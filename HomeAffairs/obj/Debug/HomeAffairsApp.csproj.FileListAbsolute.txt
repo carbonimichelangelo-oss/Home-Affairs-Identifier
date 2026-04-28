@@ -1,0 +1,15 @@
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\obj\Debug\HomeAffairsApp.csproj.AssemblyReference.cache
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\obj\Debug\HomeAffairsApp.Form1.resources
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\obj\Debug\HomeAffairs.Properties.Resources.resources
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\obj\Debug\HomeAffairsApp.csproj.GenerateResource.cache
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\obj\Debug\HomeAffairsApp.csproj.CoreCompileInputs.cache
+C:\Users\carbo\source\repos\HomeAffairsApp\HomeAffairs\obj\Debug\HomeAffairsApp.csproj.AssemblyReference.cache
+C:\Users\carbo\source\repos\HomeAffairsApp\HomeAffairs\obj\Debug\HomeAffairsApp.Form1.resources
+C:\Users\carbo\source\repos\HomeAffairsApp\HomeAffairs\obj\Debug\HomeAffairs.Properties.Resources.resources
+C:\Users\carbo\source\repos\HomeAffairsApp\HomeAffairs\obj\Debug\HomeAffairsApp.csproj.GenerateResource.cache
+C:\Users\carbo\source\repos\HomeAffairsApp\HomeAffairs\obj\Debug\HomeAffairsApp.csproj.CoreCompileInputs.cache
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\bin\Debug\HomeAffairs.exe.config
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\bin\Debug\HomeAffairs.exe
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\bin\Debug\HomeAffairs.pdb
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\obj\Debug\HomeAffairs.exe
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\obj\Debug\HomeAffairs.pdb

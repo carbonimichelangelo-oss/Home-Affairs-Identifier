@@ -1,0 +1,5 @@
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\obj\Debug\HomeAffairs.csproj.AssemblyReference.cache
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\obj\Debug\HomeAffairsApp.Form1.resources
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\obj\Debug\HomeAffairs.Properties.Resources.resources
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\obj\Debug\HomeAffairs.csproj.GenerateResource.cache
+C:\Users\carbo\source\repos\HomeAffairs\HomeAffairs\obj\Debug\HomeAffairs.csproj.CoreCompileInputs.cache
